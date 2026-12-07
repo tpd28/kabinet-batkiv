@@ -565,6 +565,87 @@ table.rk td:nth-child(3){color:inherit;font-weight:400}
 @media (max-width:900px){.mech.m4{grid-template-columns:minmax(0,1fr)}}
 .mn.c4{background:#ECE6FF;color:#5B3CC4}
 .slide[data-t="Мета проєкту"] .band h2{font-size:clamp(26px,2.5vw,36px)}
+
+.tchips{display:grid;grid-template-columns:1fr;gap:8px;margin-top:16px;max-width:480px}
+.tchips div{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:10px 14px;font-weight:700;display:flex;gap:10px;align-items:center;font-size:15px}
+.tchips b{color:#FFC83D;font-size:13px}
+.tchips div.hot{background:#fff;color:#0f1729;transform:none}
+.pn{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--bluesoft);color:var(--blue2);font-weight:800;font-size:14px;margin-bottom:8px}
+.rdy{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.rdy>.box{grid-column:span 2}.rdy>.box.w3{grid-column:span 3}
+.rdy .box{padding:18px}.rdy h3{margin:0 0 10px;color:var(--blue2)}
+.dl.sm{gap:6px;font-size:14px}.dl.sm li{padding-left:22px}.dl.sm li::before{width:10px;height:10px;top:.45em}
+.rdy[data-cycle]>.box.hot{outline:2px solid var(--blue);outline-offset:-2px}
+.cmp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(16px,2vw,28px);align-items:start}
+.cl{display:grid;gap:6px}
+.csub{margin:0 0 2px;font-weight:700;font-size:16px}
+.cb{background:var(--card);border-radius:14px;padding:8px 14px}
+.cb h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--blue2)}
+.cb p{margin:0;font-size:14px;line-height:1.4}
+.cb ul{margin:0;padding-left:18px;font-size:13px;line-height:1.35;display:grid;gap:2px}
+.c2{display:grid;grid-template-columns:1.2fr .8fr;gap:8px}
+.cb.eff{background:var(--blue);color:#fff}.cb.eff h4{color:#cfe0ff}
+.box.was{background:light-dark(#eef1f6,#1b2440)}
+.strip{display:grid;grid-template-columns:repeat(4,1fr);background:#0B2A55;color:#fff;border-radius:18px;padding:14px 20px;gap:12px}
+.strip b{display:block;font-size:24px}.strip span{font-size:13px;opacity:.85}
+.ag{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:16px;align-items:start}
+.procs{display:grid;gap:10px}
+.slide .pbtn{width:100%;height:auto;min-height:48px;display:block;background:#0B2A55;color:#fff;border:1px solid #4C90E8;border-radius:12px;padding:14px 16px;font:inherit;font-weight:700;font-size:14px;text-align:left;cursor:pointer}
+.slide .pbtn:hover{background:#123a73}
+svg.arch,svg.seq{width:100%;height:auto;display:block;max-height:calc(100vh - 300px)}
+.arch .zone{fill:light-dark(#f4f7fc,#1b2747);stroke:light-dark(#c9d8f0,#2a3656);stroke-width:1.5}
+.arch .zone.us{fill:light-dark(#e8f1fd,#16264a);stroke:#4C90E8}
+.arch .zt{font:700 14px Onest,Manrope,sans-serif;fill:var(--blue2);text-anchor:middle}
+.arch .mod{fill:var(--card);stroke:#b9cfef}
+.arch .mt{font:600 12.5px Onest,Manrope,sans-serif;fill:var(--ink);text-anchor:middle}
+.arch .tw{fill:#fff;text-anchor:middle;font-family:Onest,Manrope,sans-serif}.arch .tw.b{font-weight:800;font-size:16px}.arch .tw.s{font-size:11px;opacity:.85}
+.arch .sb{fill:var(--card);stroke:#c9d8f0;transition:.3s}
+.arch .sys.hot .sb{stroke:var(--blue);stroke-width:2.5}
+.arch .sys.hot{transform:none;box-shadow:none}
+.arch .sn{font:700 12.5px Onest,Manrope,sans-serif;fill:var(--ink)}.arch .sd{font:500 10.5px Onest,Manrope,sans-serif;fill:var(--muted)}
+.arch .lg{font:500 12px Onest,Manrope,sans-serif;fill:var(--muted)}
+.slide.on .flow{stroke-dasharray:7 5;animation:flw 1s linear infinite}
+@keyframes flw{to{stroke-dashoffset:-12}}
+.seq .gb{fill:light-dark(#f2f6fc,#1b2747)}.seq .gl{font:700 11px Onest,Manrope,sans-serif;fill:var(--muted)}
+.seq .ll{stroke:#8FA8CC;stroke-dasharray:5 5}
+.seq .pp0{fill:#0B2A55}.seq .pp1{fill:light-dark(#e8f1fd,#16264a);stroke:#4C90E8}.seq .pp{fill:var(--card);stroke:#b9cfef}
+.seq .pt{font:700 12px Onest,Manrope,sans-serif;text-anchor:middle;fill:var(--ink)}.seq .pp0t{fill:#fff}.seq .pp1t{fill:var(--blue2)}
+.seq .sl{font:600 12px Onest,Manrope,sans-serif;text-anchor:middle;fill:var(--ink)}
+.seq .dn{font:italic 500 12px Onest,Manrope,sans-serif;fill:var(--muted)}
+.slide.on .seq .stp{opacity:.12;transition:opacity .4s}
+.slide.on .seq .stp.hot,.slide.on .seq .stp.past{opacity:1;transform:none;box-shadow:none}
+.wph{border:2px dashed #8FA8CC;border-radius:20px;min-height:320px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;text-align:center;padding:24px;background:var(--card)}
+.wph b{font-size:20px;color:var(--blue2)}.wph span{color:var(--muted)}.wph em{font-style:normal;font-size:13px;color:var(--muted);margin-top:14px}
+.stages{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.stages div{background:#0B2A55;color:#fff;border-radius:16px;padding:14px 16px;display:grid;gap:4px;border:2px solid transparent}
+.stages b{font-size:15px}.stages span{font-size:13px;opacity:.85}
+.stages div.hot{border-color:#FFC83D;transform:translateY(-3px)}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.team div{display:flex;gap:10px;align-items:center}
+.team i{font-style:normal;width:42px;height:42px;border-radius:50%;background:var(--bluesoft);color:var(--blue2);display:grid;place-items:center;font-weight:800;font-size:14px;flex:none}
+.team b{display:block;font-size:12px;color:var(--blue2)}.team span{font-size:14px;font-weight:600}
+.budget{background:var(--blue);color:#fff;border-radius:14px;padding:12px 16px;margin:6px 0 10px}
+.budget b{display:block;font-size:26px}.budget span{font-size:13px;opacity:.85}
+.body{padding-bottom:12px}
+.sample{margin-top:6px}
+.mechv{display:grid;gap:10px}.mechv .box{display:flex;gap:14px;align-items:center;padding:14px 18px}.mechv .mn{margin:0;flex:none}.mechv h3{margin:0 0 2px;font-size:17px}.mechv p{margin:0}
+.mechv[data-cycle]>.box.hot{outline:2px solid var(--blue);outline-offset:-2px}
+.ptabs{display:flex;gap:8px;flex-wrap:wrap}
+.slide .ptab{height:auto;min-height:40px;padding:8px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:14px;color:var(--ink);width:auto}
+.slide .ptab.on{background:#0B2A55;color:#fff;border-color:#0B2A55}
+.slide .ptab.back{margin-left:auto;color:var(--blue2)}
+.ppane{display:none}.ppane.on{display:block}
+.ppanes svg.seq{max-height:calc(100vh - 345px);width:auto;max-width:100%;margin:0 auto}
+.slide[data-t="Функціональність кабінету"] .flist li{padding:4px 0;font-size:14px;gap:10px;grid-template-columns:28px minmax(0,1fr)}
+.slide[data-t="Функціональність кабінету"] .flist li::before{width:26px;height:26px;font-size:12px;border-radius:8px}
+.slide .dgbtn{width:auto;height:auto;margin-top:14px;padding:10px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--blue2);font-weight:700;font-size:14px;display:inline-flex}
+.slide .dgbtn:hover{border-color:var(--blue)}
+.dgm{position:fixed;inset:0;z-index:50;background:rgba(9,20,45,.55);display:none;align-items:center;justify-content:center;padding:24px}
+.dgm.open{display:flex}
+.dgw{background:var(--card);border-radius:20px;padding:16px 20px 12px;width:min(1100px,96vw);max-height:92vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.dgh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.dgh b{font-size:18px}
+.slide .dgx{width:36px;height:36px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:16px;display:grid;place-items:center}
+.dgw svg.seq{max-height:calc(92vh - 80px);width:100%}
+.kpi2 small{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -594,10 +675,11 @@ table.rk td:nth-child(3){color:inherit;font-weight:400}
  <div class="in hero" style="grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)">
   <div class="rise" style="--i:0">
    <span class="lab">КП ГІОЦ · Портал послуг міста Києва · 2027</span>
-   <h1>Кабінет батьків на Порталі послуг</h1>
+   <h1 style="font-size:clamp(30px,3.6vw,48px)">Кабінет батьків на Порталі послуг</h1>
    <p class="sub" style="font-size:clamp(15px,1.25vw,18px);opacity:.85">Модернізація ІКС «Програмна платформа для надання електронних послуг, у тому числі адміністративних», у частині створення кабінету батьків</p>
-   <p class="sub" style="font-weight:700;margin-top:14px">В одному місці — усе, що місто може запропонувати дитині</p>
-   <p style="margin-top:18px;font-size:14px;opacity:.85">Портал послуг · КП ГІОЦ · Департамент освіти і науки КМДА</p>
+   <p class="sub" style="font-weight:700;margin-top:14px">В одному кабінеті — усе, що місто може запропонувати дитині</p>
+   <div class="tchips" data-cycle data-step="1800"><div><b>01</b>Дитина в профілі та її картка</div><div><b>02</b>Послуги для дитини за віком і закладом</div><div><b>03</b>Кожна нова послуга — одразу в кабінеті</div></div>
+   <p style="margin-top:18px;font-size:14px;opacity:.9">Замовник: Департамент освіти і науки КМДА · Виконавець: КП «ГІОЦ»</p>
   </div>
   <div class="rise" style="--i:2"><svg class="kart" viewBox="0 0 520 380" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
   <path d="M20 340h480" stroke-opacity=".5"/>
@@ -611,17 +693,97 @@ table.rk td:nth-child(3){color:inherit;font-weight:400}
  </div>
 </section>
 
-<section class="slide" data-t="Загальний опис проєкту">
- <header class="band"><div class="in bh"><div><span class="lab">Загальний опис проєкту</span><h2>Послуги для дітей в одному середовищі Порталу</h2></div><span class="bn"></span></div></header>
+<section class="slide" data-t="Чому це потрібно">
+ <header class="band"><div class="in bh"><div><span class="lab">Чому це потрібно</span><h2>Батьки самі шукають послуги для дитини, а дані про дитину розкидані по системах</h2></div><span class="bn"></span></div></header>
+ <div class="body"><div class="in" style="display:grid;gap:14px">
+  <div class="cols c3" data-cycle style="grid-template-columns:repeat(3,minmax(0,1fr))">
+   <div class="box rise" style="--i:1"><span class="pn">01</span><h3>Батьки шукають послуги самі</h3><p class="mut sm" style="margin:0">Послуги для дітей розкидані по каталогу Порталу серед усіх міських послуг. У кожній послузі батьки знову вносять дані дитини.</p></div>
+   <div class="box rise" style="--i:2"><span class="pn">02</span><h3>Місто не бачить картини</h3><p class="mut sm" style="margin:0">Невідомо, які послуги дитина вже отримує, і немає способу вчасно запропонувати потрібну — наприклад, запис до першого класу.</p></div>
+   <div class="box rise" style="--i:3"><span class="pn">03</span><h3>Розрізнені системи</h3><p class="mut sm" style="margin:0">Дані про дитину — в окремих кабінетах систем закладів, не разом з іншими послугами. За харчування в школі гроші передають через дитину класному керівнику, облік — у зошиті.</p></div>
+  </div>
+  <div class="rise" style="--i:4"><span class="st b" style="margin-bottom:8px">04 · Масштаб</span>
+  <div class="nums" style="margin-top:8px">
+   <div class="num"><b data-n="62">62</b><span>тис. дітей у комунальних садках</span></div>
+   <div class="num"><b data-n="264">264</b><span>тис. учнів шкіл (лютий 2026)</span></div>
+   <div class="num"><b data-n="15">15</b><span>тис. заявок у СЕЗ ЗДО за кампанію 2025</span></div>
+   <div class="num"><b data-n="128">128</b><span>тис. замовлень учнівських квитків</span></div>
+  </div></div>
+ </div></div>
+</section>
+
+<section class="slide" data-t="Підґрунтя і готовність">
+ <header class="band"><div class="in bh"><div><span class="lab">Підґрунтя і готовність</span><h2>Що вже є для старту проєкту</h2></div><span class="bn"></span></div></header>
+ <div class="body"><div class="in rdy" data-cycle>
+  <div class="box rise w3" style="--i:1"><h3>Запит замовника</h3><ul class="dl sm"><li>Ініціатор — Департамент освіти і науки КМДА</li><li>Лист замовника — готується</li></ul></div>
+  <div class="box rise w3" style="--i:2"><h3>Партнери й системи</h3><ul class="dl sm"><li>Міські: ІКС «Освіта», СЕЗ ЗДО, «КиївСпорт», система учнівських квитків, РТГК, «Київ Цифровий»</li><li>Державні: Дія (Дія Шерінг)</li></ul></div>
+  <div class="box rise" style="--i:4"><h3>Попит</h3><ul class="dl sm"><li>Батьки 62 тис. дітей у садках і 264 тис. учнів шкіл</li><li>Уже на Порталі: оплата харчування в садочку, запис до першого класу; заява до ДЮСШ — у реалізації</li></ul></div>
+  <div class="box rise" style="--i:5"><h3>Модель</h3><ul class="dl sm"><li>Соціальний ефект: усі послуги для дитини в одному кабінеті</li><li>КМЦП «Цифровий Київ», захід 6.1 — цифрові сервіси, системи, реєстри</li></ul></div>
+  <div class="box rise" style="--i:6"><h3>Підтримка користувачів</h3><ul class="dl sm"><li>Існуюча підтримка Порталу послуг</li></ul></div>
+ </div></div>
+</section>
+
+<section class="slide" data-t="Картка дитини">
+ <header class="band"><div class="in bh"><div><span class="lab">Компонент 01</span><h2>Картка дитини: заклади, які вона відвідує</h2></div><span class="bn"></span></div></header>
+ <div class="body"><div class="in g2">
+  <div class="rise" style="--i:1">
+   <ul class="dl big" style="font-size:15px">
+    <li>Батьки додають дитину в <b>«Мій профіль» → «Дані про дітей»</b>: через Дію або вручну.</li>
+    <li>Портал шукає дитину в системах закладів освіти за свідоцтвом, ПІБ і датою народження.</li>
+    <li>У <b>картці дитини</b> з’являються її заклади: садочок або школа — номер, назва, адреса.</li>
+    <li>Коли дитину зарахують до гуртка чи спортивної школи — заклад додається в картку.</li>
+    <li>По кожному закладу можна перейти в <b>деталі перебування</b>: у садочку — відвідуваність і харчування, у школі — відвідуваність, харчування, меню.</li>
+   </ul>
+<button type="button" class="dgbtn" onclick="this.closest('.slide').querySelector('.dgm').classList.add('open')">Діаграма процесу: додавання дитини →</button>  </div>
+  <div class="rp rise" style="--i:2" data-rp="s1"></div>
+ </div><p class="sample in">Макет за реальним кабінетом Порталу, дані — приклад.</p></div>
+<div class="dgm" onclick="if(event.target===this)this.classList.remove('open')"><div class="dgw"><div class="dgh"><b>Процес: додавання дитини</b><button type="button" class="dgx" onclick="this.closest('.dgm').classList.remove('open')" aria-label="Закрити">✕</button></div><svg class="seq" viewBox="0 0 900 346" role="img"><defs><marker id="rp1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#D2453A"/></marker><marker id="bp1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1463ff"/></marker></defs><rect x="8" y="68" width="884" height="114" rx="10" class="gb"/><text x="18" y="84" class="gl">Ініціація</text><rect x="8" y="186" width="884" height="78" rx="10" class="gb"/><text x="18" y="202" class="gl">Обробка</text><rect x="8" y="268" width="884" height="42" rx="10" class="gb"/><text x="18" y="284" class="gl">Результат</text><line x1="150.0" y1="50" x2="150.0" y2="314" class="ll"/><rect x="82.0" y="10" width="136" height="40" rx="10" class="pp0"/><text x="150.0" y="35" class="pt pp0t">Батьки</text><line x1="376.66666666666663" y1="50" x2="376.66666666666663" y2="314" class="ll"/><rect x="308.66666666666663" y="10" width="136" height="40" rx="10" class="pp1"/><text x="376.66666666666663" y="35" class="pt pp1t">Портал послуг</text><line x1="603.3333333333333" y1="50" x2="603.3333333333333" y2="314" class="ll"/><rect x="535.3333333333333" y="10" width="136" height="40" rx="10" class="pp"/><text x="603.3333333333333" y="35" class="pt ppt">Дія</text><line x1="830.0" y1="50" x2="830.0" y2="314" class="ll"/><rect x="762.0" y="10" width="136" height="40" rx="10" class="pp"/><text x="830.0" y="35" class="pt ppt">Системи закладів</text><g data-cycle data-acc data-step="1000"><g class="stp"><line x1="150.0" y1="96" x2="372.66666666666663" y2="96" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp1)"/><text x="263.3333333333333" y="90" class="sl">1. «Додати дитину» в «Мій профіль»</text></g><g class="stp"><line x1="376.66666666666663" y1="132" x2="599.3333333333333" y2="132" stroke="#D2453A" stroke-width="2.2" marker-end="url(#rp1)"/><text x="489.99999999999994" y="126" class="sl">2. Запит свідоцтва (Дія Шерінг)</text></g><g class="stp"><line x1="603.3333333333333" y1="168" x2="380.66666666666663" y2="168" stroke="#D2453A" stroke-width="2.2" marker-end="url(#rp1)"/><text x="489.99999999999994" y="162" class="sl">3. Дані свідоцтва</text></g><g class="stp"><line x1="376.66666666666663" y1="214" x2="826.0" y2="214" stroke="#D2453A" stroke-width="2.2" marker-end="url(#rp1)"/><text x="603.3333333333333" y="208" class="sl">4. Пошук: свідоцтво, ПІБ, дата народження</text></g><g class="stp"><line x1="830.0" y1="250" x2="380.66666666666663" y2="250" stroke="#D2453A" stroke-width="2.2" marker-end="url(#rp1)"/><text x="603.3333333333333" y="244" class="sl">5. Заклад дитини</text></g><g class="stp"><line x1="376.66666666666663" y1="296" x2="154.0" y2="296" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp1)"/><text x="263.3333333333333" y="290" class="sl">6. Картка дитини із закладами</text></g></g><text x="18" y="334" class="dn">Дані: Портал зберігає дані дитини в профілі батьків; дані про заклад — у СЕЗ ЗДО, ІКС «Освіта», «КиївСпорт»</text></svg></div></div>
+</section>
+
+<section class="slide" data-t="Розділ «Послуги для дітей»">
+ <header class="band"><div class="in bh"><div><span class="lab">Компонент 02</span><h2>Розділ «Послуги для дітей»: за закладом і віком</h2></div><span class="bn"></span></div></header>
+ <div class="body"><div class="in g2">
+  <div class="rise" style="--i:1">
+   <p class="big" style="font-size:16px;margin-bottom:8px"><b>Садочок:</b> квитанції та оплата харчування, а в 6 років — запис до першого класу.</p>
+   <p class="big" style="font-size:16px;margin-bottom:8px"><b>Школа:</b> ГПД, харчування, відсутність, учнівський квиток — у міру готовності ІКС «Освіта».</p>
+   <p class="big" style="font-size:16px;margin-bottom:8px"><b>За віком:</b> наявні послуги Порталу — спортивна школа, переведення, запис до садочка чи школи.</p>
+   <p class="big" style="font-size:16px;margin-bottom:8px"><b>Заяви</b> щодо дитини та їхні статуси — теж тут.</p>
+   <p class="big" style="font-size:16px;margin-bottom:8px"><b>Сповіщення:</b> статуси, нагадування про оплату, нові пропозиції — на пошту і пушем у «Київ Цифровий».</p><button type="button" class="dgbtn" onclick="this.closest('.slide').querySelector('.dgm').classList.add('open')">Діаграма процесу: оплата харчування в садочку →</button>
+  </div>
+  <div class="rp rise" style="--i:2" data-rp="s2y"></div>
+ </div><p class="sample in">Макет за реальним кабінетом Порталу, дані — приклад.</p></div>
+<div class="dgm" onclick="if(event.target===this)this.classList.remove('open')"><div class="dgw"><div class="dgh"><b>Процес: оплата харчування в садочку</b><button type="button" class="dgx" onclick="this.closest('.dgm').classList.remove('open')" aria-label="Закрити">✕</button></div><svg class="seq" viewBox="0 0 900 382" role="img"><defs><marker id="rp2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#D2453A"/></marker><marker id="bp2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1463ff"/></marker></defs><rect x="8" y="68" width="884" height="114" rx="10" class="gb"/><text x="18" y="84" class="gl">Ініціація</text><rect x="8" y="186" width="884" height="114" rx="10" class="gb"/><text x="18" y="202" class="gl">Обробка</text><rect x="8" y="304" width="884" height="42" rx="10" class="gb"/><text x="18" y="320" class="gl">Результат</text><line x1="150.0" y1="50" x2="150.0" y2="350" class="ll"/><rect x="82.0" y="10" width="136" height="40" rx="10" class="pp0"/><text x="150.0" y="35" class="pt pp0t">Батьки</text><line x1="320.0" y1="50" x2="320.0" y2="350" class="ll"/><rect x="252.0" y="10" width="136" height="40" rx="10" class="pp1"/><text x="320.0" y="35" class="pt pp1t">Портал послуг</text><line x1="490.0" y1="50" x2="490.0" y2="350" class="ll"/><rect x="422.0" y="10" width="136" height="40" rx="10" class="pp"/><text x="490.0" y="35" class="pt ppt">Платіжний модуль</text><line x1="660.0" y1="50" x2="660.0" y2="350" class="ll"/><rect x="592.0" y="10" width="136" height="40" rx="10" class="pp"/><text x="660.0" y="35" class="pt ppt">СЕЗ ЗДО</text><line x1="830.0" y1="50" x2="830.0" y2="350" class="ll"/><rect x="762.0" y="10" width="136" height="40" rx="10" class="pp"/><text x="830.0" y="35" class="pt ppt">«Київ Цифровий»</text><g data-cycle data-acc data-step="1000"><g class="stp"><line x1="660.0" y1="96" x2="324.0" y2="96" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp2)"/><text x="490.0" y="90" class="sl">1. Нова квитанція</text></g><g class="stp"><line x1="320.0" y1="132" x2="826.0" y2="132" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp2)"/><text x="575.0" y="126" class="sl">2. Пуш «Нова квитанція»</text></g><g class="stp"><line x1="830.0" y1="168" x2="154.0" y2="168" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp2)"/><text x="490.0" y="162" class="sl">3. Сповіщення</text></g><g class="stp"><line x1="150.0" y1="214" x2="316.0" y2="214" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp2)"/><text x="235.0" y="208" class="sl">4. Оплата</text></g><g class="stp"><line x1="320.0" y1="250" x2="486.0" y2="250" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp2)"/><text x="405.0" y="244" class="sl">5. Платіж</text></g><g class="stp"><line x1="320.0" y1="286" x2="656.0" y2="286" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp2)"/><text x="490.0" y="280" class="sl">6. Факт оплати</text></g><g class="stp"><line x1="320.0" y1="332" x2="154.0" y2="332" stroke="#1463ff" stroke-width="2.2" marker-end="url(#bp2)"/><text x="235.0" y="326" class="sl">7. «Оплачено», лист на пошту</text></g></g><text x="18" y="370" class="dn">Дані: квитанції й факт оплати — у СЕЗ ЗДО; Портал показує їх у кабінеті</text></svg></div></div>
+</section>
+
+<section class="slide" data-t="Кожна нова послуга — одразу в кабінеті">
+ <header class="band"><div class="in bh"><div><span class="lab">Компонент 03</span><h2>Кожна нова послуга для дітей — одразу в кабінеті</h2></div><span class="bn"></span></div></header>
+ <div class="body"><div class="in" style="display:grid;gap:14px">
+  <div class="mech m4" data-cycle>
+   <div class="box rise" style="--i:1"><span class="mn c1">1</span><h3>Нова послуга для дітей</h3><p class="mut sm" style="margin:0">Садочок, школа, позашкілля чи послуга за віком — реалізована на Порталі.</p></div>
+   <div class="mar" aria-hidden="true">→</div>
+   <div class="box rise" style="--i:2"><span class="mn c2">2</span><h3>Правило підбору</h3><p class="mut sm" style="margin:0">Для яких дітей: заклад і вік. Налаштовує адміністратор Порталу.</p></div>
+   <div class="mar" aria-hidden="true">→</div>
+   <div class="box rise" style="--i:3"><span class="mn c3">3</span><h3>Пропозиція в кабінеті</h3><p class="mut sm" style="margin:0">У «Послугах для дітей», пуш у «Київ Цифровий» і лист на пошту.</p></div>
+   <div class="mar" aria-hidden="true">→</div>
+   <div class="box rise" style="--i:4"><span class="mn c4">4</span><h3>Результат — у картці дитини</h3><p class="mut sm" style="margin:0">Статус заяви, новий заклад, відвідуваність, харчування.</p></div>
+  </div>
+  <div class="ambit rise" style="--i:5">
+   <div><span class="st" style="background:#FFC83D;color:#4D3A00">Амбітна ціль</span><h3>Вести дитину в одному місці — від садочка до випускного</h3><p style="margin:0;opacity:.92">Кабінет росте разом із послугами для дітей — без окремої розробки для кожної.</p></div>
+   <ol class="journey" data-cycle data-step="1500"><li><i>🧸</i>Садочок</li><li><i>🎒</i>Перший клас</li><li><i>📚</i>Школа</li><li><i>⚽</i>Гуртки й спорт</li><li><i>🎓</i>Випускний</li></ol>
+  </div>
+ </div></div>
+</section>
+
+<section class="slide" data-t="Функціональність кабінету">
+ <header class="band"><div class="in bh"><div><span class="lab">Функціональність кабінету</span><h2>Що плануємо поступово додавати</h2></div><span class="bn"></span></div></header>
  <div class="body"><div class="in g2" style="grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)">
   <div class="rise" style="--i:1">
-   <p class="big">Кабінет батьків: дитина в профілі, картка дитини з її закладами, розділ «Послуги для дітей».</p>
-   <p class="big">Батьки не шукають послуги — кабінет пропонує їх за закладом і віком дитини.</p>
-   <div class="box" style="margin-top:8px"><span class="st b">Канал</span><p style="margin:8px 0 0">Портал послуг</p></div>
+   <p class="big">Механізм кабінету однаковий для всіх послуг — їх додаємо поступово, у міру готовності систем закладів.</p>
+   <div class="box" style="margin-top:8px"><span class="st b">Поетапно</span><ul class="dl sm" style="margin-top:10px"><li>Етап 1 — дитина в профілі, заклади й деталі перебування</li><li>Етап 2 — розділ «Послуги для дітей»: харчування в садочку, перший клас, заяви та статуси</li><li>Далі — шкільні послуги, учнівський квиток, довідки про щеплення</li></ul></div>
   </div>
   <ol class="flist rise" style="--i:2" data-cycle data-step="1800">
    <li>Діти в профілі батьків — через Дію або вручну</li>
    <li>Картка дитини з її закладами</li>
+   <li>Деталі перебування в закладі: відвідуваність, харчування, меню</li>
    <li>Розділ «Послуги для дітей» — пропозиції за закладом і віком</li>
    <li>Квитанції та оплата харчування в садочку</li>
    <li>Пропозиція запису до першого класу</li>
@@ -630,99 +792,10 @@ table.rk td:nth-child(3){color:inherit;font-weight:400}
    <li>Оплата харчування (другий прийом)</li>
    <li>Повідомлення про відсутність</li>
    <li>Замовлення учнівського квитка і зміна фото</li>
+   <li>Довідки про щеплення дитини</li>
    <li>Заяви щодо дитини та їхні статуси, зокрема до спортивних шкіл</li>
   </ol>
  </div></div>
-</section>
-
-<section class="slide" data-t="Передумови та проблематика">
- <header class="band"><div class="in bh"><div><span class="lab">Передумови та проблематика</span><h2>Батьки шукають послуги для дитини самі, а дані про дитину розкидані по системах</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in" style="display:grid;gap:14px">
-  <div class="nums rise" style="--i:1">
-   <div class="num"><b data-n="62">62</b><span>тис. дітей у комунальних садках</span></div>
-   <div class="num"><b data-n="264">264</b><span>тис. учнів шкіл (лютий 2026)</span></div>
-   <div class="num"><b data-n="15">15</b><span>тис. заявок у СЕЗ ЗДО за кампанію 2025</span></div>
-   <div class="num"><b data-n="128">128</b><span>тис. замовлень учнівських квитків</span></div>
-  </div>
-  <div class="cols" data-cycle style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">
-   <div class="box rise" style="--i:2"><h3>Пошук послуг</h3><p class="mut sm" style="margin:0">Послуги для дітей розкидані по каталогу Порталу серед усіх міських послуг.</p></div>
-   <div class="box rise" style="--i:3"><h3>Повторне введення даних</h3><p class="mut sm" style="margin:0">У кожній послузі батьки знову вносять дані дитини.</p></div>
-   <div class="box rise" style="--i:4"><h3>Окремий кабінет садочків</h3><p class="mut sm" style="margin:0">Дані про дитину в садочку — в окремому кабінеті, а не разом з іншими послугами для дитини.</p></div>
-   <div class="box rise" style="--i:5"><h3>Школа без кабінету для батьків</h3><p class="mut sm" style="margin:0">Заяви на ГПД, харчування, учнівський квиток подаються через школу.</p></div>
-   <div class="box rise" style="--i:6"><h3>Дані</h3><p class="mut sm" style="margin:0">Місто не бачить, які послуги дитина отримує, і не може вчасно запропонувати потрібну.</p></div>
-  </div>
- </div></div>
-</section>
-
-<section class="slide" data-t="Нормативна основа">
- <header class="band"><div class="in bh"><div><span class="lab">Нормативна основа</span><h2>Закони, якими керуємося</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in"><ol class="lawl" data-cycle><li class="rise" style="--i:1"><b>Закон України «Про освіту»</b><span>від 05.09.2017 № 2145-VIII</span></li><li class="rise" style="--i:2"><b>Закон України «Про дошкільну освіту»</b><span>від 06.06.2024 № 3788-IX, чинний з 01.01.2025</span></li><li class="rise" style="--i:3"><b>Закон України «Про повну загальну середню освіту»</b><span>від 16.01.2020 № 463-IX</span></li><li class="rise" style="--i:4"><b>Закон України «Про позашкільну освіту»</b><span>від 22.06.2000 № 1841-III</span></li><li class="rise" style="--i:5"><b>Закон України «Про захист персональних даних»</b><span>від 01.06.2010 № 2297-VI</span></li></ol></div></div>
-</section>
-
-<section class="slide" data-t="Формування запиту та робоча група">
- <header class="band"><div class="in bh"><div><span class="lab">Формування запиту та робоча група</span><h2>Ініціатор — Департамент освіти і науки КМДА</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in cols" data-cycle>
-  <div class="box rise" style="--i:1"><span class="st b">Зовнішні учасники</span><p style="margin:10px 0 0">Департамент освіти і науки КМДА.</p></div>
-  <div class="box rise" style="--i:2"><span class="st b">Внутрішні (КП ГІОЦ)</span><p style="margin:10px 0 0">Продакт Порталу послуг, проєктний менеджер, бізнес-аналітик, дизайнер, команди ІКС «Освіта», СЕЗ ЗДО, «КиївСпорт».</p></div>
-  <div class="box bl rise" style="--i:3"><span class="st" style="background:#fff;color:#0b4fd6">Що зроблено</span><ul class="dl" style="margin-top:10px"><li>Проаналізовано закони про освіту та наявні послуги Порталу для дітей.</li><li>Сформовано модель «Отримувачі послуг» — картка користувача та картка дитини.</li><li>Визначено етапи і склад першого етапу.</li></ul></div>
- </div></div>
-</section>
-
-<section class="slide" data-t="Мета проєкту">
- <header class="band"><div class="in bh"><div><span class="lab">Мета проєкту</span><h2>Створити механізм кабінету: дитина прив’язана до батьків, а кожна нова послуга для дітей одразу з’являється в кабінеті</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in" style="display:grid;gap:14px">
-  <div class="mech m4" data-cycle>
-   <div class="box rise" style="--i:1"><span class="mn c1">1</span><h3>Дитина — у профілі батьків</h3><p class="mut sm" style="margin:0">У картці дитини — заклади, які вона відвідує.</p></div>
-   <div class="mar" aria-hidden="true">→</div>
-   <div class="box rise" style="--i:2"><span class="mn c2">2</span><h3>Нова послуга — одразу пропозиція</h3><p class="mut sm" style="margin:0">Будь-яка нова послуга для дітей з’являється як пропозиція тим, кому підходить.</p></div>
-   <div class="mar" aria-hidden="true">→</div>
-   <div class="box rise" style="--i:3"><span class="mn c3">3</span><h3>Отримана послуга — в кабінеті</h3><p class="mut sm" style="margin:0">Заяви, статуси, оплати, а новий заклад — у картці дитини.</p></div>
-   <div class="mar" aria-hidden="true">→</div>
-   <div class="box rise" style="--i:4"><span class="mn c4">4</span><h3>Повідомляємо</h3><p class="mut sm" style="margin:0">Статуси — на пошту, як по всіх послугах Порталу, і пуш у «Київ Цифровий»: нагадування про оплату, пропозиції.</p></div>
-  </div>
-  <div class="ambit rise" style="--i:5">
-   <div><span class="st" style="background:#FFC83D;color:#4D3A00">Амбітна ціль</span><h3>Вести дитину в одному місці — від садочка до випускного</h3><p style="margin:0;opacity:.92">Кожна нова послуга для дітей додається в кабінет — і батьки бачать увесь шлях дитини в одному місці.</p></div>
-   <ol class="journey" data-cycle data-step="1500"><li><i>🧸</i>Садочок</li><li><i>🎒</i>Перший клас</li><li><i>📚</i>Школа</li><li><i>⚽</i>Гуртки й спорт</li><li><i>🎓</i>Випускний</li></ol>
-  </div>
- </div></div>
-</section>
-
-<section class="slide" data-t="Цілі проєкту">
- <header class="band"><div class="in bh"><div><span class="lab">Цілі проєкту</span><h2>Цілі модернізації</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in cols c4" data-cycle>
-  <div class="box rise" style="--i:1"><div class="ico c1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3>Користувацький досвід</h3><p class="mut sm" style="margin:0">Один вхід — Портал послуг. Дитина додається один раз, послуги кабінет пропонує сам за закладом і віком.</p></div>
-  <div class="box rise" style="--i:2"><div class="ico c2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div><h3>Механізм для нових послуг</h3><p class="mut sm" style="margin:0">Кожна нова послуга для дітей одразу потрапляє в кабінет — як пропозиція і як отримана послуга.</p></div>
-  <div class="box rise" style="--i:3"><div class="ico c3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Дані та прозорість</h3><p class="mut sm" style="margin:0">Заклади дитини і статуси заяв в одному місці; місто бачить, які послуги отримують діти.</p></div>
-  <div class="box rise" style="--i:4"><div class="ico c4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8 8l3 7M16 8l-3 7"/></svg></div><h3>Інтеграція екосистеми</h3><p class="mut sm" style="margin:0">СЕЗ ЗДО, ІКС «Освіта», «КиївСпорт», Дія, платіжний модуль; сповіщення через «Київ Цифровий».</p></div>
- </div></div>
-</section>
-
-<section class="slide" data-t="Картка дитини">
- <header class="band"><div class="in bh"><div><span class="lab">Як працює кабінет</span><h2>Картка дитини: заклади, які вона відвідує</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in g2">
-  <div class="rise" style="--i:1">
-   <ul class="dl big">
-    <li>Батьки додають дитину в <b>«Мій профіль» → «Дані про дітей»</b>: через Дію або вручну.</li>
-    <li>Портал шукає дитину в системах закладів освіти за свідоцтвом, ПІБ і датою народження.</li>
-    <li>У <b>картці дитини</b> з’являються її заклади: садочок або школа — номер, назва, адреса.</li>
-    <li>Коли дитину зарахують до гуртка чи спортивної школи — заклад додається в картку.</li>
-   </ul>
-  </div>
-  <div class="rp rise" style="--i:2" data-rp="s1"></div>
- </div><p class="sample in">Макет за реальним кабінетом Порталу, дані — приклад.</p></div>
-</section>
-
-<section class="slide" data-t="Розділ «Послуги для дітей»">
- <header class="band"><div class="in bh"><div><span class="lab">Як працює кабінет</span><h2>Розділ «Послуги для дітей»: що належить дитині за закладом і віком</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in g2">
-  <div class="rise" style="--i:1">
-   <p class="big" style="font-size:16px;margin-bottom:8px"><b>Садочок:</b> квитанції та оплата харчування, а в 6 років — запис до першого класу.</p>
-   <p class="big" style="font-size:16px;margin-bottom:8px"><b>Школа:</b> ГПД, харчування, відсутність, учнівський квиток — у міру готовності ІКС «Освіта».</p>
-   <p class="big" style="font-size:16px;margin-bottom:8px"><b>За віком:</b> наявні послуги Порталу — спортивна школа, переведення, запис до садочка чи школи.</p>
-   <p class="big" style="font-size:16px;margin-bottom:8px"><b>Заяви</b> щодо дитини та їхні статуси — теж тут.</p>
-  </div>
-  <div class="rp rise" style="--i:2" data-rp="s2"></div>
- </div><p class="sample in">Макет за реальним кабінетом Порталу, дані — приклад.</p></div>
 </section>
 
 <section class="slide" data-t="Кабінет підказує послуги">
@@ -753,29 +826,33 @@ table.rk td:nth-child(3){color:inherit;font-weight:400}
  </div></div>
 </section>
 
-<section class="slide" data-t="Майбутня модель процесів і сервісів">
- <header class="band"><div class="in bh"><div><span class="lab">Майбутня модель процесів і сервісів</span><h2>Як є → як має бути</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in" style="display:grid;gap:10px">
-  <div class="tw rise" style="--i:1"><table class="rk"><thead><tr><th>Послуга</th><th>Як є</th><th>Як має бути</th></tr></thead><tbody data-cycle data-step="2600"><tr><td>Дані про дитину</td><td>Вносяться в кожній послузі окремо</td><td>Дитина один раз у профілі, заклади — в картці дитини</td></tr><tr><td>Оплата харчування в садочку</td><td>Окремий кабінет садочків</td><td>Квитанції та оплата в розділі «Послуги для дітей»</td></tr><tr><td>Запис до першого класу</td><td>Батьки самі знаходять послугу</td><td>Кабінет пропонує запис у 6 років, школа вже підібрана</td></tr><tr><td>Шкільні сервіси</td><td>Через школу</td><td>Заява на ГПД, дієтичні потреби, оплата харчування, відсутність, учнівський квиток — у кабінеті</td></tr><tr><td>Спортивні школи</td><td>Подання заяви до ДЮСШ на Порталі — у реалізації</td><td>Статус заяви в розділі «Послуги для дітей», після зарахування спортшкола — в картці дитини</td></tr></tbody></table></div>
-  <p class="note rise" style="--i:2">Рольова модель Порталу послуг не змінюється.</p>
- </div></div>
-</section>
-
-<section class="slide" data-t="Інтеграції">
- <header class="band"><div class="in bh"><div><span class="lab">Інтеграція з зовнішніми системами</span><h2>Інтеграції з реєстрами та системами</h2></div><span class="bn"></span></div></header>
+<section class="slide" data-t="Архітектура взаємодії">
+ <header class="band"><div class="in bh"><div><span class="lab">Архітектура взаємодії</span><h2>Портал — для батьків, дані — у системах закладів</h2></div><span class="bn"></span></div></header>
  <div class="body"><div class="in">
-  <div class="tw rise" style="--i:1"><table class="rk"><thead><tr><th>Система</th><th>Для чого</th><th>Чому потрібно</th></tr></thead><tbody data-cycle data-step="2600"><tr><td>Дія (Дія Шерінг)</td><td>Свідоцтво про народження дитини</td><td>Зараз дані дитини вводяться вручну в кожній послузі, з ризиком помилок у ПІБ і даті народження</td></tr><tr><td>СЕЗ ЗДО</td><td>Садочок дитини, квитанції за харчування</td><td>Зараз дані про дитину в садочку і квитанції — в окремому кабінеті, не разом з іншими послугами</td></tr><tr><td>ІКС «Освіта»</td><td>Школа дитини, шкільні сервіси</td><td>Зараз у школи немає кабінету для батьків: заяви на ГПД, харчування, відсутність — через школу</td></tr><tr><td>Система учнівських квитків</td><td>Замовлення квитка, зміна фото</td><td>Зараз квиток замовляють у «Київ Цифровий», окремо від інших послуг для дитини</td></tr><tr><td>«КиївСпорт»</td><td>Заяви до ДЮСШ, статуси, факт зарахування</td><td>Зараз статус видно лише по заяві — немає інформації по дитині про всі її заклади в одному місці</td></tr><tr><td>РТГК</td><td>Реєстрація дитини — для підбору школи</td><td>Зараз батьки самі шукають школу; з даними про реєстрацію кабінет підкаже школу за місцем проживання</td></tr><tr><td>Платіжний модуль Порталу</td><td>Оплата харчування</td><td>Зараз за харчування в школі гроші передають через дитину класному керівнику, облік — у зошиті</td></tr><tr><td>«Київ Цифровий»</td><td>Пуш-сповіщення батькам: статуси заяв, нагадування про оплату, пропозиції послуг для дитини</td><td>Зараз Портал повідомляє на пошту лише про подані заяви; про оплату чи нову послугу для дитини батьки дізнаються самі</td></tr></tbody></table></div>
+  <div class="box rise" style="--i:1;padding:14px;max-width:1060px;margin:0 auto"><svg class="arch" viewBox="0 0 900 460" role="img" aria-label="Схема взаємодії кабінету батьків з системами"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="context-stroke"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#D2453A"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1463ff"/></marker></defs><rect x="10" y="185" width="140" height="80" rx="14" fill="#0B2A55"/><text x="80" y="220" class="tw b">Батьки</text><text x="80" y="242" class="tw s">законний представник</text><rect x="200" y="20" width="250" height="420" rx="18" class="zone us"/><text x="325" y="50" class="zt">Портал послуг</text><rect x="220" y="76" width="210" height="52" rx="10" class="mod"/><text x="325" y="107" class="mt">Мій профіль › Дані про дітей</text><rect x="220" y="148" width="210" height="52" rx="10" class="mod"/><text x="325" y="179" class="mt">Картка дитини і деталі закладу</text><rect x="220" y="220" width="210" height="52" rx="10" class="mod"/><text x="325" y="251" class="mt">Розділ «Послуги для дітей»</text><rect x="220" y="292" width="210" height="52" rx="10" class="mod"/><text x="325" y="323" class="mt">Заяви, статуси та пуш-сповіщення</text><rect x="220" y="364" width="210" height="52" rx="10" class="mod"/><text x="325" y="395" class="mt">Сповіщення на пошту</text><line x1="150" y1="225" x2="198" y2="225" stroke="#1463ff" stroke-width="2.5" marker-end="url(#ahb)" marker-start="url(#ahb)" class="flow"/><rect x="560" y="20" width="330" height="320" rx="18" class="zone"/><text x="725" y="50" class="zt">Суміжні системи міста</text><g data-cycle data-step="1500"><g class="sys"><line x1="452" y1="82" x2="598" y2="82" stroke="#D2453A" stroke-width="2.5" marker-end="url(#ahr)" marker-start="url(#ahr)" class="flow"/><rect x="600" y="64" width="275" height="37" rx="9" class="sb"/><text x="614" y="80" class="sn">СЕЗ ЗДО</text><text x="614" y="94" class="sd">садочок, квитанції, відвідуваність, харчування</text></g><g class="sys"><line x1="452" y1="127" x2="598" y2="127" stroke="#D2453A" stroke-width="2.5" marker-end="url(#ahr)" marker-start="url(#ahr)" class="flow"/><rect x="600" y="109" width="275" height="37" rx="9" class="sb"/><text x="614" y="125" class="sn">ІКС «Освіта»</text><text x="614" y="139" class="sd">школа, шкільні послуги, меню</text></g><g class="sys"><line x1="452" y1="172" x2="598" y2="172" stroke="#D2453A" stroke-width="2.5" marker-end="url(#ahr)" marker-start="url(#ahr)" class="flow"/><rect x="600" y="154" width="275" height="37" rx="9" class="sb"/><text x="614" y="170" class="sn">«КиївСпорт»</text><text x="614" y="184" class="sd">заяви до ДЮСШ, зарахування</text></g><g class="sys"><line x1="452" y1="217" x2="598" y2="217" stroke="#D2453A" stroke-width="2.5" marker-end="url(#ahr)" marker-start="url(#ahr)" class="flow"/><rect x="600" y="199" width="275" height="37" rx="9" class="sb"/><text x="614" y="215" class="sn">Система учнівських квитків</text><text x="614" y="229" class="sd">квиток, фото</text></g><g class="sys"><line x1="452" y1="262" x2="598" y2="262" stroke="#D2453A" stroke-width="2.5" marker-end="url(#ahr)" marker-start="url(#ahr)" class="flow"/><rect x="600" y="244" width="275" height="37" rx="9" class="sb"/><text x="614" y="260" class="sn">РТГК</text><text x="614" y="274" class="sd">реєстрація дитини</text></g><g class="sys"><line x1="452" y1="307" x2="598" y2="307" stroke="#1463ff" stroke-width="2.5" marker-end="url(#ahb)" class="flow"/><rect x="600" y="289" width="275" height="37" rx="9" class="sb"/><text x="614" y="305" class="sn">«Київ Цифровий»</text><text x="614" y="319" class="sd">пуш-сповіщення</text></g></g><rect x="560" y="355" width="330" height="85" rx="18" class="zone"/><text x="725" y="382" class="zt">Зовнішні (державні) системи</text><line x1="598" y1="416" x2="452" y2="416" stroke="#D2453A" stroke-width="2.5" marker-end="url(#ahr)" class="flow"/><rect x="600" y="396" width="275" height="37" rx="9" class="sb"/><text x="614" y="412" class="sn">Дія (Дія Шерінг)</text><text x="614" y="426" class="sd">свідоцтво про народження</text><line x1="12" y1="330" x2="36" y2="330" stroke="#D2453A" stroke-width="3"/><text x="42" y="334" class="lg">персональні дані</text><text x="42" y="348" class="lg">дитини</text><line x1="12" y1="370" x2="36" y2="370" stroke="#1463ff" stroke-width="3"/><text x="42" y="374" class="lg">службові дані,</text><text x="42" y="388" class="lg">сповіщення</text></svg></div>
  </div></div>
 </section>
 
-<section class="slide" data-t="Цінність для учасників процесу">
- <header class="band"><div class="in bh"><div><span class="lab">Цінність для учасників процесу</span><h2>Місто турбується про дитину — і батьки це бачать</h2></div><span class="bn"></span></div></header>
+<section class="slide" data-t="Переваги впровадження">
+ <header class="band"><div class="in bh"><div><span class="lab">Переваги впровадження</span><h2>Місто турбується про дитину — і батьки це бачать</h2></div><span class="bn"></span></div></header>
+ <div class="body"><div class="in cols" data-cycle style="grid-template-columns:repeat(3,minmax(0,1fr))">
+  <div class="box rise" style="--i:1"><div class="ico c1"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><circle cx="17" cy="10" r="2.5"/><path d="M3 20c.8-3.5 3-5 6-5s5.2 1.5 6 5M14.5 20c.4-2.2 1.6-3.4 3.5-3.4 1.6 0 2.7.9 3 3.4"/></svg></div><h3>Батьки</h3><ul class="dl sm"><li>Дитина додається один раз</li><li>Усі послуги для дитини в одному місці</li><li>Відвідуваність, харчування, статуси — без пошуку</li><li>Оплата харчування без готівки</li></ul></div>
+  <div class="box rise" style="--i:2"><div class="ico c3"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Замовник і заклади</h3><ul class="dl sm"><li>Дані про охоплення дітей послугами</li><li>Нові послуги одразу доходять до батьків</li><li>Менше паперових заяв і дзвінків</li></ul></div>
+  <div class="box rise" style="--i:3"><div class="ico c4"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8 8l3 7M16 8l-3 7"/></svg></div><h3>Місто й ГІОЦ</h3><ul class="dl sm"><li>Механізм повторно використовується для кожної нової послуги для дітей</li><li>Зростання відвідуваності Порталу</li><li>Внесок у КМЦП «Цифровий Київ»</li></ul></div>
+ </div></div>
+</section>
+
+<section class="slide" data-t="Команда та ресурси">
+ <header class="band"><div class="in bh"><div><span class="lab">Команда та ресурси</span><h2>Етапи, команда і фінансування</h2></div><span class="bn"></span></div></header>
  <div class="body"><div class="in" style="display:grid;gap:14px">
-  <div class="g2e" data-cycle>
-   <div class="box bl rise" style="--i:1"><h3 style="font-size:22px">Для батьків</h3><p class="big" style="margin:0">Усе про дитину в одному місці: її заклади, послуги, які їй належать, і заяви зі статусами. Не треба шукати й знову вносити ті самі дані.</p></div>
-   <div class="box bl mint rise" style="--i:2"><h3 style="font-size:22px">Для міста</h3><p class="big" style="margin:0">Батьки бачать усе, що місто може запропонувати дитині, а послуги знаходять тих, кому вони потрібні.</p></div>
+  <div class="stages rise" style="--i:1" data-cycle data-step="1800">
+   <div><b>1. ТВ</b><span>квітень–травень 2027</span></div><div><b>2. Закупівля</b><span>червень–липень 2027</span></div><div><b>3. Розробка</b><span>серпень–жовтень 2027</span></div><div><b>4. Інтеграції й тестування</b><span>жовтень–листопад 2027</span></div><div><b>5. Впровадження</b><span>грудень 2027</span></div>
   </div>
-  <div class="box rise" style="--i:3"><h3>Для закладів освіти і спортивних шкіл</h3><p class="mut" style="margin:0">Менше паперових заяв і дзвінків, структуровані дані від батьків.</p></div>
+  <div class="box rise" style="--i:2;padding:14px 18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><span class="st b">Розробка поетапно</span><span class="sm">Етап 1 — дитина та її заклади → Етап 2 — розділ «Послуги для дітей» → Далі — шкільні послуги в міру готовності систем</span></div>
+  <div class="g2" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+   <div class="box rise" style="--i:3"><h3>Команда проєкту</h3><div class="team"><div><i>ЄП</i><span><b>PO</b>Євгенія Попович</span></div><div><i>ІМ</i><span><b>PM</b>Ігор Маляренко</span></div><div><i>ТД</i><span><b>BA</b>Тетяна Дубенюк</span></div><div><i>ОЛ</i><span><b>UI/UX</b>Ольга Летягіна</span></div></div></div>
+   <div class="box rise" style="--i:4"><h3>Ресурси</h3><div class="budget"><b>10 000 000 грн</b><span>орієнтовний бюджет</span></div><ul class="dl sm"><li>КМЦП «Цифровий Київ», захід 6.1 — цифрові сервіси, системи, реєстри</li><li>Замовник: Департамент освіти і науки КМДА</li><li>КП ГІОЦ: замовник закупівлі й розробки</li></ul></div>
+  </div>
  </div></div>
 </section>
 
@@ -788,57 +865,6 @@ table.rk td:nth-child(3){color:inherit;font-weight:400}
   <div class="kpi2 rise" style="--i:4"><b>30 %</b><span>заяв для дітей — з пропозиції кабінету</span><em>Батьки не шукають послугу в каталозі</em></div>
   <div class="kpi2 rise" style="--i:5"><b>70 %</b><span>заяв до першого класу — онлайн</span><em>Пропозиція запису приходить сама, коли дитині 6 років</em></div>
   <div class="kpi2 rise" style="--i:6"><b>80 %</b><span>оплат харчування в садочку — через Портал</span><em>Квитанція і оплата поруч з даними дитини</em></div>
- </div></div>
-</section>
-
-<section class="slide" data-t="Основні ризики">
- <header class="band"><div class="in bh"><div><span class="lab">Ризики проєкту</span><h2>Ризики та заходи</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in">
-  <div class="tw rise" style="--i:1"><table class="rk"><thead><tr><th>Ризик</th><th>Вплив</th><th>Захід</th></tr></thead><tbody data-cycle data-step="2600"><tr><td>Пошук дитини в системах закладів потребує аналізу і, можливо, доопрацювань</td><td>Строки етапу 1</td><td>Аналіз на старті проєкту, узгодження доопрацювань з командами систем</td></tr><tr><td>Шкільні сервіси ще не розроблені в ІКС «Освіта»</td><td>Шкільні послуги з’являються пізніше</td><td>Поетапний запуск: сервіси додаються в міру готовності</td></tr><tr><td>Учнівський квиток — окрема система-партнер, аналізу поки недостатньо</td><td>Замовлення квитка і зміна фото — пізніше</td><td>Окремий аналіз інтеграції з системою учнівських квитків</td></tr><tr><td>Статуси заяв до ДЮСШ і факт зарахування треба передбачити в обміні з «КиївСпорт»</td><td>Спортшкола з’являється в картці не одразу</td><td>Закласти ці дані в обмін ще під час реалізації подання заяви</td></tr><tr><td>Розбіжності в даних дитини (свідоцтво, ПІБ)</td><td>Дитину не знайдено</td><td>Верифікація через Дію, підказка батькам</td></tr><tr><td>Батьки не знають про кабінет</td><td>Мало дітей у профілях</td><td>Пропозиції в «Київ Цифровий», інформування через заклади</td></tr></tbody></table></div>
- </div></div>
-</section>
-
-<section class="slide" data-t="Команда та ресурси">
- <header class="band"><div class="in bh"><div><span class="lab">Команда та ресурси</span><h2>Хто замовляє, виконує, фінансує і супроводжує</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in g2" style="grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)">
-  <div class="tw rise" style="--i:1"><table class="rk"><tbody data-cycle data-step="2200">
-   <tr><td>Замовник</td><td>Департамент освіти і науки КМДА</td></tr>
-   <tr><td>Виконавець / адміністратор</td><td>КП ГІОЦ (Портал послуг)</td></tr>
-   <tr><td>Учасники інтеграцій</td><td>Команди ІКС «Освіта», СЕЗ ЗДО, «КиївСпорт», система учнівських квитків</td></tr>
-   <tr><td>Джерело фінансування</td><td>Міський бюджет / міська цільова програма</td></tr>
-   <tr><td>Супровід після запуску</td><td>ДЕПАК (адміністратор Порталу): моніторинг інтеграцій, додавання нових послуг у правила підбору, підтримка</td></tr>
-  </tbody></table></div>
-  <div class="num rise" style="--i:2;display:flex;flex-direction:column;justify-content:center"><span style="margin:0 0 6px">Орієнтовний бюджет</span><b>10 000 000</b><span>грн</span></div>
- </div></div>
-</section>
-
-<section class="slide" data-t="План подальших робіт">
- <header class="band"><div class="in bh"><div><span class="lab">План подальших робіт</span><h2>Запускаємо те, що вже можливо, і додаємо послуги в міру готовності систем</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in" style="display:grid;gap:14px">
-  <div class="tl" data-cycle data-step="3000" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-   <div class="fill"></div>
-   <div class="stg rise" style="--i:1"><b>Етап 1 · Дитина та її заклад</b><ul class="dl sm" style="font-weight:500"><li>дитина в профілі: через Дію або вручну;</li><li>пошук у СЕЗ ЗДО та ІКС «Освіта» за свідоцтвом, ПІБ і датою народження;</li><li>садочок або школа — у картці дитини.</li></ul></div>
-   <div class="stg rise" style="--i:2"><b>Етап 2 · Розділ «Послуги для дітей»</b><ul class="dl sm" style="font-weight:500"><li>садочок: квитанції та оплата харчування;</li><li>6 років: запис до першого класу;</li><li>підказки наявних послуг Порталу за віком;</li><li>заяви щодо дитини та їхні статуси.</li></ul></div>
-   <div class="stg rise" style="--i:3"><b>Далі · Послуги для школярів</b><ul class="dl sm" style="font-weight:500"><li>ГПД, дієтичні потреби, оплата харчування;</li><li>повідомлення про відсутність;</li><li>учнівський квиток, зміна фото;</li><li>гуртки і спортшколи в картці дитини.</li></ul></div>
-  </div>
-  <div class="box bl rise" style="--i:4;display:flex;gap:14px;align-items:center;flex-wrap:wrap"><span class="st" style="background:#fff;color:#0b4fd6">Чому поетапно</span><span>Кожну послугу додаємо в кабінет, щойно її готова підтримати відповідна система-партнер. Кожен етап дає батькам користь і не чекає на готовність усіх систем.</span></div>
- </div></div>
-</section>
-
-<section class="slide" data-t="Рольова модель">
- <header class="band"><div class="in bh"><div><span class="lab">Рольова модель</span><h2>Хто подає, для кого і хто опрацьовує</h2></div><span class="bn"></span></div></header>
- <div class="body"><div class="in" style="display:grid;gap:14px">
-  <div class="mech" data-cycle>
-   <div class="box rise" style="--i:1"><span class="mn c1">1</span><h3>Батьки / законний представник</h3><p class="mut sm" style="margin:0">Користувач Порталу. Додає дитину в профіль, отримує пропозиції, подає заяви, оплачує, бачить статуси.</p></div>
-   <div class="mar" aria-hidden="true">→</div>
-   <div class="box rise" style="--i:2"><span class="mn c2">2</span><h3>Дитина — отримувач послуги</h3><p class="mut sm" style="margin:0">Не користувач Порталу, а картка в профілі батьків: дані дитини і заклади, які вона відвідує. Послуги підбираються саме для неї.</p></div>
-   <div class="mar" aria-hidden="true">→</div>
-   <div class="box rise" style="--i:3"><span class="mn c3">3</span><h3>Заклади</h3><p class="mut sm" style="margin:0">Садочок, школа, спортшкола. Опрацьовують заяви у своїх системах — СЕЗ ЗДО, ІКС «Освіта», «КиївСпорт» — і передають статуси в кабінет.</p></div>
-  </div>
-  <div class="cols" data-cycle data-step="2400" style="grid-template-columns:repeat(2,minmax(0,1fr))">
-   <div class="box rise" style="--i:4"><span class="st b">Департамент освіти і науки КМДА</span><p style="margin:10px 0 0">Замовник: визначає, які послуги для дітей з’являються в кабінеті.</p></div>
-   <div class="box rise" style="--i:5"><span class="st b">Адміністратор Порталу · КП ГІОЦ</span><p style="margin:10px 0 0">Налаштовує правила підбору послуг за закладом і віком, довідники та інтеграції.</p></div>
-  </div>
  </div></div>
 </section>
 
@@ -868,6 +894,7 @@ let cur=-1;
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const go=i=>{i=Math.max(0,Math.min(N-1,i));slides[i].scrollIntoView({behavior:RM?'auto':'smooth',inline:'start',block:'nearest'})};
+window.goSlide=t=>{const i=slides.findIndex(s=>s.dataset.t===t);if(i>=0)go(i)};
 const hooks={};
 const setCur=i=>{
   if(i===cur)return;
@@ -1069,7 +1096,7 @@ const players=[...document.querySelectorAll('[data-demo]')].map(r=>mkPlayer(r,DE
 const runPlayers=i=>players.forEach(p=>{p.root.classList.remove('big');if(slides[i].contains(p.root))p.start(0);else p.stop()});
 
 /* counters */
-hooks['Передумови та проблематика']=()=>{
+hooks['Чому це потрібно']=()=>{
   document.querySelectorAll('[data-n]').forEach(el=>{
     const t=+el.dataset.n,t0=performance.now(),d=1100;
     if(RM){el.textContent=t;return}
@@ -1194,7 +1221,7 @@ setInterval(()=>{const h=document.querySelector('.hub');if(!h||matchMedia('(pref
 (()=>{
 const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const TOP='<div class="rp-top"><span class="rp-logo"><i>К</i><span>ПОРТАЛ ПОСЛУГ<small>KYIV.DIGITAL</small></span></span><span class="rp-nav"><span>Міські послуги</span><span>Часті запитання</span></span><span class="rp-mut" style="color:#1B2433;font-weight:600">Пошук</span><span class="rp-mut" style="color:#1B2433;font-weight:600">Доступність</span><span class="rp-usr"><span class="rp-av">РК</span>Роман К.</span></div>';
-const SIDE=on=>'<div class="rp-side"><h6>КАБІНЕТ</h6><div><i></i>Мої послуги</div><div><i></i>Чернетки</div><div><i></i>Мої документи</div><h6>МОЇ РОЗДІЛИ</h6><div><i></i>Обрані заходи</div><div><i></i>Мої події</div><div><i></i>Мої фахівці</div><div'+(on==='kids'?' class="on"':'')+'><i></i>Послуги для дітей</div><div><i></i>Мій бізнес</div><h6>АКАУНТ</h6><div'+(on==='prof'?' class="on"':'')+'><i></i>Мій профіль</div><div><i></i>Мої сповіщення</div></div>';
+const SIDE=on=>'<div class="rp-side"><h6>КАБІНЕТ</h6><div><i></i>Мої послуги</div><div><i></i>Чернетки</div><div><i></i>Мої документи</div><h6>МОЇ РОЗДІЛИ</h6><div><i></i>Обрані заходи</div><div><i></i>Мої події</div><div><i></i>Мої фахівці</div><div'+(on==='kids'?' class="on"':'')+'><i></i>Послуги для дітей</div><div><i></i>Мій бізнес</div><h6>АКАУНТ</h6><div'+(on==='prof'?' class="on"':'')+'><i></i>Мій профіль</div><div'+(on==='notif'?' class="on"':'')+'><i></i>Мої сповіщення</div></div>';
 const PAGE=(on,main)=>TOP+'<div class="rp-body">'+SIDE(on)+'<div class="rp-main">'+main+'</div></div>';
 const PROF_HEAD='<div class="rp-h1">Мій профіль</div><div class="rp-mut">Ваші дані захищені й використовуються лише для послуг порталу.</div>'+
  '<div class="rp-card" style="display:flex;align-items:center;gap:12px"><span class="rp-av" style="width:40px;height:40px;font-size:14px">РК</span><div><b style="font-size:15px">Калинець Роман Васильович</b><div class="rp-mut">Телефон: +380 67 000 00 00 · Електронна пошта: roman@example.com</div></div></div>';
@@ -1210,6 +1237,9 @@ const IROW=(ic,n,a,t,c,nw)=>'<div class="rp-row"'+(nw?' style="background:#EAF7F
 const SVC=(t,d,r)=>'<div class="rp-row"><span><b>'+t+'</b>'+(d?'<div class="rp-mut">'+d+'</div>':'')+'</span>'+r+'</div>';
 const SOON=t=>'<div class="rp-row"><span class="rp-soon">'+t+'</span><span class="rp-tag tg">Незабаром</span></div>';
 const KHEAD=(k,who)=>KIDBAND+TABS(k)+'<div class="rp-card"><div class="rp-ch" style="font-size:13px;margin-bottom:4px">'+who+'</div>';
+const DET=(child,inst,t,tc,a,b)=>PAGE('prof','<div class="rp-mut" style="margin-bottom:4px">Мій профіль › Дані про дітей › '+child+'</div><div style="display:flex;align-items:center;gap:10px"><div class="rp-h1" style="margin:0">'+inst+'</div><span class="rp-tag'+(tc?' '+tc:'')+'">'+t+'</span></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px">'+a+(b||'')+'</div>');
+const ATT=(m,sum,d)=>'<div class="rp-card"><div class="rp-ch"><span class="rp-ic">✓</span>Відвідуваність</div><div class="rp-mut">'+m+'</div><b style="font-size:15px">'+sum+'</b><div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:8px">'+d.map(x=>'<i style="display:block;height:16px;border-radius:4px;background:'+(x===1?'#2BC4A0':x===2?'#FFC83D':'#E3E8F0')+'"></i>').join('')+'</div><div class="rp-mut" style="margin-top:6px">■ присутній &nbsp; <span style="color:#C99A00">■</span> повідомлено про відсутність</div></div>';
+const ML=r=>r.map(x=>'<div class="rp-row"><span class="rp-mut" style="min-width:70px">'+x[0]+'</span><span style="flex:1;text-align:right">'+x[1]+'</span></div>').join('');
 const SC={
  s1:[
   {c:'«Мій профіль» → «Дані про дітей» → «Додати дитину»',h:PAGE('prof',PROF_HEAD+KIDS_CARD('<span class="rp-btn hl">+ Додати дитину</span>'))},
@@ -1217,6 +1247,9 @@ const SC={
   {c:'Портал шукає дитину в системах закладів освіти',h:PAGE('prof',PROF_HEAD+KIDS_CARD('<div class="rp-row"><span><b>Калинець Іван Романович</b><div class="rp-mut">12.03.2020 · свідоцтво І-КВ 123456</div></span></div><div class="rp-mut" style="margin-top:6px"><span class="rp-spin"></span>Шукаємо заклад освіти дитини…</div><div style="margin-top:10px"><span class="rp-btn">+ Додати дитину</span></div>'))},
   {c:'Картка дитини: садочок, який вона відвідує',h:CARD('Калинець Іван Романович','12.03.2020 · 6 років','І-КВ 123456',IROW('⌂','Заклад дошкільної освіти № 312 «Сонечко»','вул. Ревуцького, 9 · Дарницький район','Садочок'))},
   {c:'Школяр: школа, а після зарахування — ще й спортшкола',h:CARD('Калинець Софія Романівна','04.09.2016 · 9 років','І-КВ 654321',IROW('✎','Спеціалізована школа № 155','вул. Бажана, 14 · Дарницький район','Школа','tb')+IROW('⚽','ДЮСШ № 5 · плавання','вул. Ахматової, 7 · зараховано 01.12.2026','Спортшкола','tv',1))}
+,
+  {c:'Садочок: деталі перебування — відвідуваність і харчування',h:DET('Калинець Іван Романович','ЗДО № 312 «Сонечко»','Садочок','',ATT('Листопад 2026','18 з 20 днів',[1,1,1,1,1,1,0,1,1,1,1,1,1,1,0,1,1,1,1,1])+'<div class="rp-card"><div class="rp-ch"><span class="rp-ic">🍲</span>Харчування сьогодні</div>'+ML([['Сніданок','Каша вівсяна, какао'],['Обід','Суп з фрикадельками, тефтелі, компот'],['Полуденок','Сирники, кефір']])+'<div class="rp-row"><span><b>Квитанція за листопад</b></span><span class="rp-tag">Сплачено</span></div></div>')},
+  {c:'Школа: відвідуваність, харчування, меню',h:DET('Калинець Софія Романівна','Спеціалізована школа № 155','Школа','tb',ATT('Листопад 2026','19 з 21 дня · 2 дні — повідомлено батьками',[1,1,1,1,1,1,1,1,2,2,1,1,1,1,1,1,1,1,1,1,1])+'<div class="rp-card"><div class="rp-ch"><span class="rp-ic">🍎</span>Меню на тиждень · 4-Б клас</div>'+ML([['Пн','Омлет, салат, чай'],['Вт','Сирники зі сметаною'],['Ср','Каша гречана, котлета']])+'<div class="rp-row"><span><b>Сніданок</b><div class="rp-mut">Дієтичні потреби: без лактози</div></span><span class="rp-tag">Обрано</span></div></div>')}
  ],
  s2:[
   {c:'Дитина в садочку: оплата харчування',h:PAGE('kids',KHEAD(0,'Послуги для Івана · ЗДО № 312')+SVC('Харчування в садочку','Квитанція за листопад 2026','<b>1 240 грн</b><span class="rp-btn hl">Сплатити</span>')+SVC('Харчування в садочку','Жовтень 2026','<span class="rp-tag">Сплачено</span>')+'</div>')},
@@ -1224,8 +1257,19 @@ const SC={
   {c:'Дитина в школі: послуги з’являтимуться в міру готовності ІКС «Освіта»',h:PAGE('kids',KHEAD(1,'Послуги для Софії · Школа № 155')+['Заява на ГПД','Дієтичні потреби, вибір сніданку','Оплата харчування (другий прийом)','Повідомлення про відсутність','Замовлення учнівського квитка','Зміна фото для учнівського квитка'].map(SOON).join('')+'</div>')},
   {c:'За віком — наявні послуги Порталу',h:PAGE('kids',KHEAD(1,'Може знадобитися Софії')+[['Зарахування дитини до ДЮСШ','Оберіть школу та вид спорту, підпишіть заяву КЕП'],['Переведення дитини в нову школу','Заявка на переведення без черг та паперів']].map(t=>SVC(t[0],t[1],'<span class="rp-tag tb">Онлайн</span><span class="rp-btn">Перейти</span>')).join('')+'</div>')},
   {c:'Заяви щодо дитини та їхні статуси',h:PAGE('kids',KHEAD(1,'Заяви щодо Софії')+SVC('Зарахування дитини до ДЮСШ','ДЮСШ № 5 · плавання · подано 28.11.2026 · опрацьовує «КиївСпорт»','<span class="rp-tag tb">На розгляді</span>')+SVC('Переведення дитини в нову школу','Подано 02.09.2025','<span class="rp-tag">Виконано</span>')+'</div>')}
+ ],
+ s3:[
+  {c:'Послуги для школяра — у розділі «Послуги для дітей»',h:PAGE('kids',KHEAD(1,'Послуги для Софії · Школа № 155')+[['Заява на зарахування до групи подовженого дня','4-Б клас · 2026/2027'],['Дієтичні потреби та вибір сніданку','Меню на наступний тиждень'],['Оплата харчування (другий прийом)','Грудень 2026 · 960 грн'],['Повідомлення про відсутність','Школу буде повідомлено одразу'],['Учнівський квиток і зміна фото','Через систему учнівських квитків']].map(t=>SVC(t[0],t[1],'<span class="rp-btn">Обрати</span>')).join('')+'</div>')},
+  {c:'Вибір сніданку з урахуванням дієтичних потреб',h:PAGE('kids',KHEAD(1,'Сніданок на тиждень · Софія')+'<div class="rp-info"><b>Дієтичні потреби</b>Без лактози — враховано в меню</div>'+[['Понеділок','Омлет, салат','Каша рисова'],['Вівторок','Сирники (без лактози)','Запіканка'],['Середа','Каша гречана','Млинці']].map(d=>'<div class="rp-row"><span class="rp-mut" style="min-width:80px">'+d[0]+'</span><span class="rp-tag tb">'+d[1]+'</span><span class="rp-tag">'+d[2]+'</span></div>').join('')+'<div style="margin-top:8px"><span class="rp-btn hl">Зберегти вибір</span></div></div>')},
+  {c:'Повідомлення про відсутність — школа бачить одразу',h:PAGE('kids',KHEAD(1,'Повідомлення про відсутність · Софія')+'<div class="rp-fs">'+F('З','08.12.2026',1)+F('По','10.12.2026',1)+F('Причина','Хвороба',1)+F('Коментар','Довідку надамо після одужання')+'</div><div style="margin-top:8px"><span class="rp-btn hl">Повідомити школу</span></div></div>')}
+ ],
+ s4:[
+  {c:'Сповіщення про дитину — у кабінеті, на пошті й пушем',h:PAGE('notif','<div class="rp-h1">Мої сповіщення</div>'+[['🍲','Нова квитанція за харчування Івана','ЗДО № 312 · 1 240 грн · сплатити до 10.12','Сьогодні'],['⚽','Заяву до ДЮСШ № 5 розглянуто','Софію зараховано до групи з плавання','Вчора'],['🎒','Іванові 6 років — час до школи','Подайте заяву до першого класу','01.12']].map(n=>'<div class="rp-card" style="display:flex;gap:10px;align-items:center"><span class="rp-ic">'+n[0]+'</span><div style="flex:1"><b>'+n[1]+'</b><div class="rp-mut">'+n[2]+'</div></div><span class="rp-mut">'+n[3]+'</span></div>').join(''))},
+  {c:'Статус заяви до ДЮСШ — у розділі «Послуги для дітей»',h:PAGE('kids',KHEAD(1,'Заяви щодо Софії')+SVC('Зарахування дитини до ДЮСШ','ДЮСШ № 5 · плавання · опрацьовує «КиївСпорт»','<span class="rp-tag">Зараховано</span>')+SVC('Повідомлення про відсутність','08–10.12.2026 · Школа № 155','<span class="rp-tag tb">Отримано школою</span>')+'</div>')},
+  {c:'Після зарахування спортшкола — в картці дитини',h:CARD('Калинець Софія Романівна','04.09.2016 · 9 років','І-КВ 654321',IROW('✎','Спеціалізована школа № 155','вул. Бажана, 14 · Дарницький район','Школа','tb')+IROW('⚽','ДЮСШ № 5 · плавання','вул. Ахматової, 7 · зараховано 01.12.2026','Спортшкола','tv',1))}
  ]
 };
+SC.s2y=[SC.s2[0],SC.s2[1],SC.s3[0],SC.s3[1],SC.s2[3],SC.s2[4],SC.s4[0]];
 document.querySelectorAll('[data-rp]').forEach(root=>{
   const sc=SC[root.dataset.rp]; if(!sc) return;
   root.innerHTML='<div class="rp-scr"><div class="rpv"></div></div><div class="rp-ctl"><span class="rp-cap"></span><span class="rp-dots">'+sc.map((_,i)=>'<button type="button" aria-label="Крок '+(i+1)+'">'+(i+1)+'</button>').join('')+'</span></div>';
@@ -1249,8 +1293,15 @@ const tick=()=>{document.querySelectorAll('[data-cycle]').forEach(c=>{const sl=c
  if(!sl||!sl.classList.contains('on')){items.forEach(x=>x.classList.remove('hot'));st.delete(c);return}
  const step=+(c.dataset.step||2400),now=Date.now(),s=st.get(c)||{i:-1,t:0};if(now-s.t<step)return;
  s.i=(s.i+1)%items.length;s.t=now;st.set(c,s);items.forEach((x,j)=>x.classList.toggle('hot',j===s.i));
- if(c.classList.contains('journey'))items.forEach((x,j)=>x.classList.toggle('past',j<s.i));});};
+ if(c.classList.contains('journey')||c.hasAttribute('data-acc'))items.forEach((x,j)=>x.classList.toggle('past',j<s.i));});};
 setInterval(tick,300);})();
+</script>
+<script>
+(()=>{let cur=0,manual=false,t=Date.now();
+const set=i=>{cur=i;document.querySelectorAll('.ppane').forEach((p,j)=>p.classList.toggle('on',j===i));document.querySelectorAll('.ptab:not(.back)').forEach((b,j)=>b.classList.toggle('on',j===i));t=Date.now();};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelectorAll('.dgm.open').forEach(m=>m.classList.remove('open'))});
+window.showProc=i=>{manual=true;set(i);if(window.goSlide)goSlide('Процеси');};
+setInterval(()=>{const sl=document.querySelector('.slide[data-t="Процеси"]');if(!sl||!sl.classList.contains('on')){manual=false;return}if(!manual&&Date.now()-t>10000)set((cur+1)%2);},500);})();
 </script>
 </body>
 </html>
